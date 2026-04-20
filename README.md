@@ -5,8 +5,7 @@ This project analyzes what drives the success of independent coffee shops in Pen
 
 To capture both dimensions, we define a composite target:
 
-𝑦
-=
+𝑦 =
 log
 ⁡
 (
